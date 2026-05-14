@@ -61,6 +61,9 @@ export default function Footer() {
             connect@aiventurelink.com
           </span>
         </div>
+        <p className="mt-4 text-[11px] text-aivl-text-muted/70 text-center break-all">
+          Impact-Site-Verification: 4961874e-9a82-4106-8247-fcc865011d96
+        </p>
       </div>
     </footer>
   );
